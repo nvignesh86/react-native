@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "523251513583",
+    "project_id": "iconic-lane-314615",
+    "storage_bucket": "iconic-lane-314615.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523251513583:android:191e8ee08b4a9c9b60031a",
+        "android_client_info": {
+          "package_name": "com.myfirstapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "523251513583-gnvims077bvknq82vpu6hfrjbljkf3fk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myfirstapp",
+            "certificate_hash": "ce9a5ef19ab43650a5f45a9d0ded0121c942dfa6"
+          }
+        },
+        {
+          "client_id": "523251513583-6q4v491vs3u0g6rteng1frsftrs4fur1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXGDx2iZa20YONNXbmlQClBy7mjIa3F1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "523251513583-6q4v491vs3u0g6rteng1frsftrs4fur1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

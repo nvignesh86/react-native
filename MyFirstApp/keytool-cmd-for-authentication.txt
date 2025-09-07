@@ -1,0 +1,14 @@
+run in ./android/app
+
+C:\"Program Files"\Java\jdk1.8.0_271\bin\keytool -genkey -v -keystore debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -validity 10000
+
+C:\"Program Files"\Java\jdk1.8.0_271\bin\keytool -keystore debug.keystore -list -v
+
+keytool password: android
+
+
+URL: https://www.youtube.com/watch?v=SdYp5JdMvs0
+
+https://www.pradipdebnath.com/2020/10/06/how-to-implement-google-login-in-react-native-with-firebase/
+
+http://localhost:8081/debugger-ui/
